@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Our Peace Shall Stand As Firm As Rocky Mountains."</em> — <strong>William Shakespeare</strong></p>
+<p align="center"><em>"The worst of our faults is our interest in other people&#x27;s faults."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
