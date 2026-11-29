@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"The worst of our faults is our interest in other people&#x27;s faults."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
+<p align="center"><em>"Inside the Great Mystery that is, we don&#x27;t really own anything. What is this competition we feel then, before we go, one at a time, through the same gate?"</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
