@@ -84,6 +84,7 @@ Merged pull requests to upstream open-source projects:
 | :--- | :--- | :---: |
 | [**CTFd**](https://github.com/CTFd/CTFd) | [Add `.ruff_cache` to `.dockerignore` (#3163)](https://github.com/CTFd/CTFd/pull/3163) | ✅ Merged |
 | [**CrossGL**](https://github.com/CrossGL/crosstl) | [Lower integer geometric builtins through float in CUDA and HIP (#5119)](https://github.com/CrossGL/crosstl/pull/5119) | ✅ Merged |
+| [**Open Suite**](https://github.com/scottsturrock/open-suite) | [Enforce ObjectInputFilter allowlist on project file deserialization (#40)](https://github.com/scottsturrock/open-suite/pull/40) | ✅ Merged |
 
 ---
 
