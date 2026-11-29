@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Inside the Great Mystery that is, we don&#x27;t really own anything. What is this competition we feel then, before we go, one at a time, through the same gate?"</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"I Never Did A Day&#x27;S Work In My Life. It Was All Fun."</em> — <strong>Thomas A. Edison</strong></p>
 <!-- QUOTE_END -->
 
 ---
