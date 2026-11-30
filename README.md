@@ -89,7 +89,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"There is no harm in patience, and no profit in lamentation. Death is easier to bear (than) that which precedes it, and more severe than that which comes after it. Remember the death of the Apostle of God, and your sorrow will be lessened."</em> — <strong>Abu Bakr (R.A)</strong></p>
+<p align="center"><em>"I Was Influenced A Lot By Those Around Me - There Was A Lot Of Singing That Went On In The Cotton Fields."</em> — <strong>Willie Nelson</strong></p>
 <!-- QUOTE_END -->
 
 ---
