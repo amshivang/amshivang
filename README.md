@@ -89,7 +89,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Real Loss Is Only Possible When You Love Something More Than You Love Yourself."</em> — <strong>Robin Williams</strong></p>
+<p align="center"><em>"You Are Not Only Responsible For What You Say, But Also For What You Do Not Say."</em> — <strong>Martin Luther</strong></p>
 <!-- QUOTE_END -->
 
 ---
