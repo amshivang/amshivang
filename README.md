@@ -90,7 +90,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"We should not give up and we should not allow the problem to defeat us."</em> — <strong>Abdul Kalam</strong></p>
+<p align="center"><em>"When Obstacles Arise, You Change Your Direction To Reach Your Goal; You Do Not Change Your Decision To Get There."</em> — <strong>Zig Ziglar</strong></p>
 <!-- QUOTE_END -->
 
 ---
