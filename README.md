@@ -90,7 +90,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"When Obstacles Arise, You Change Your Direction To Reach Your Goal; You Do Not Change Your Decision To Get There."</em> — <strong>Zig Ziglar</strong></p>
+<p align="center"><em>"Lord, Lord, How Subject We Old Men Are To This Vice Of Lying!"</em> — <strong>William Shakespeare</strong></p>
 <!-- QUOTE_END -->
 
 ---
