@@ -90,7 +90,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Lord, Lord, How Subject We Old Men Are To This Vice Of Lying!"</em> — <strong>William Shakespeare</strong></p>
+<p align="center"><em>"Do not be deceived by a man&#x27;s eloquence; rather whoever fulfils trusts and refrains from impugning people&#x27;s honour is a real man."</em> — <strong>Umar ibn Al-Khattāb (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
