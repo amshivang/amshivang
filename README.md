@@ -90,7 +90,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Only the soul knows what love is."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"Work As If You Were To Live A Hundred Years. Pray As If You Were To Die Tomorrow."</em> — <strong>Benjamin Franklin</strong></p>
 <!-- QUOTE_END -->
 
 ---
