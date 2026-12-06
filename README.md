@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"If you are born with fame, it is an accident. If you die with fame, it is an achievement."</em> — <strong>Abdul Kalam</strong></p>
+<p align="center"><em>"Why Shouldn&#x27;T Truth Be Stranger Than Fiction? Fiction, After All, Has To Make Sense."</em> — <strong>Mark Twain</strong></p>
 <!-- QUOTE_END -->
 
 ---
