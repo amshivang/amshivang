@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Whether you love God or you love a human being, if you love enough you will come into the presence of Love itself."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"If you are born with fame, it is an accident. If you die with fame, it is an achievement."</em> — <strong>Abdul Kalam</strong></p>
 <!-- QUOTE_END -->
 
 ---
