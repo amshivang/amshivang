@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Why Shouldn&#x27;T Truth Be Stranger Than Fiction? Fiction, After All, Has To Make Sense."</em> — <strong>Mark Twain</strong></p>
+<p align="center"><em>"Lovers don&#x27;t finally meet somewhere. They&#x27;re in each other all along."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
