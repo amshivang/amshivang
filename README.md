@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Indignation Is A Submission Of Our Thoughts, But Not Of Our Desires."</em> — <strong>Bertrand Russell</strong></p>
+<p align="center"><em>"Come, come, whoever you are. Wanderer, worshiper, lover of leaving. It doesn&#x27;t matter. Ours is not a caravan of despair. come, even if you have broken your vows a thousand times. Come, yet again, come, come."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
