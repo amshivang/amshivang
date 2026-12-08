@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"In Music The Passions Enjoy Themselves."</em> — <strong>Friedrich Nietzsche</strong></p>
+<p align="center"><em>"Let&#x27;S Pray That The Human Race Never Escapes From Earth To Spread Its Iniquity Elsewhere."</em> — <strong>C. S. Lewis</strong></p>
 <!-- QUOTE_END -->
 
 ---
