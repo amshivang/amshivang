@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"The World Is A Dangerous Place To Live; Not Because Of The People Who Are Evil, But Because Of The People Who Don&#x27;T Do Anything About It."</em> — <strong>Albert Einstein</strong></p>
+<p align="center"><em>"In Music The Passions Enjoy Themselves."</em> — <strong>Friedrich Nietzsche</strong></p>
 <!-- QUOTE_END -->
 
 ---
