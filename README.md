@@ -84,6 +84,7 @@ Merged pull requests to upstream open-source projects:
 | [**CrossGL**](https://github.com/CrossGL/crosstl) | [Lower integer geometric builtins through float in CUDA and HIP (#5119)](https://github.com/CrossGL/crosstl/pull/5119) | ✅ Merged |
 | [**Open Suite**](https://github.com/scottsturrock/open-suite) | [Enforce ObjectInputFilter allowlist on project file deserialization (#40)](https://github.com/scottsturrock/open-suite/pull/40) | ✅ Merged |
 | [**ARTEX**](https://github.com/BaaRai/ARTEX) | [Run husky prepare from repo root so the pre-commit hook installs (#776)](https://github.com/BaaRai/ARTEX/pull/776) | ✅ Merged |
+| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Skip the Windows-path navtree test on macOS and Linux (#1694)](https://github.com/gelenmedya/rustyfiles/pull/1694) | ✅ Merged |
 
 ---
 
