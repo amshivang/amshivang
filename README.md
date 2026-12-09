@@ -89,7 +89,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"A Place For Everything, Everything In Its Place."</em> — <strong>Benjamin Franklin</strong></p>
+<p align="center"><em>"All your anxiety is because of your desire for harmony. Seek disharmony, then you will gain peace."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
