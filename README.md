@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Let&#x27;S Pray That The Human Race Never Escapes From Earth To Spread Its Iniquity Elsewhere."</em> — <strong>C. S. Lewis</strong></p>
+<p align="center"><em>"A Place For Everything, Everything In Its Place."</em> — <strong>Benjamin Franklin</strong></p>
 <!-- QUOTE_END -->
 
 ---
