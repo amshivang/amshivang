@@ -89,7 +89,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"All your anxiety is because of your desire for harmony. Seek disharmony, then you will gain peace."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"He who is greedy is disgraced; he who discloses his hardship will always be humiliated; he who has no control over his tongue will often have to face discomfort."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
