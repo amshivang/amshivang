@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Convictions Are More Dangerous Foes Of Truth Than Lies."</em> — <strong>Friedrich Nietzsche</strong></p>
+<p align="center"><em>"Grief can be the garden of compassion. If you keep your heart open through everything, your pain can become your greatest ally in your life&#x27;s search for love and wisdom."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
