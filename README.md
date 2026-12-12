@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Grief can be the garden of compassion. If you keep your heart open through everything, your pain can become your greatest ally in your life&#x27;s search for love and wisdom."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"If You Have Good Thoughts They Will Shine Out Of Your Face Like Sunbeams And You Will Always Look Lovely."</em> — <strong>Roald Dahl</strong></p>
 <!-- QUOTE_END -->
 
 ---
