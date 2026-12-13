@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"If You Have Good Thoughts They Will Shine Out Of Your Face Like Sunbeams And You Will Always Look Lovely."</em> — <strong>Roald Dahl</strong></p>
+<p align="center"><em>"The Truth. It Is A Beautiful And Terrible Thing, And Must Therefore Be Treated With Great Caution."</em> — <strong>J. K. Rowling</strong></p>
 <!-- QUOTE_END -->
 
 ---
