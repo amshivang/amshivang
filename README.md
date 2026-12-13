@@ -88,7 +88,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"The Truth. It Is A Beautiful And Terrible Thing, And Must Therefore Be Treated With Great Caution."</em> — <strong>J. K. Rowling</strong></p>
+<p align="center"><em>"You Know You Are On The Road To Success If You Would Do Your Job, And Not Be Paid For It."</em> — <strong>Oprah Winfrey</strong></p>
 <!-- QUOTE_END -->
 
 ---
