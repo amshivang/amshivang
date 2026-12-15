@@ -85,6 +85,7 @@ Merged pull requests to upstream open-source projects:
 | [**ARTEX**](https://github.com/BaaRai/ARTEX) | [Run husky prepare from repo root so the pre-commit hook installs (#776)](https://github.com/BaaRai/ARTEX/pull/776) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Skip the Windows-path navtree test on macOS and Linux (#1694)](https://github.com/gelenmedya/rustyfiles/pull/1694) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The tray icon can be hidden while running in the background (#2558)](https://github.com/gelenmedya/rustyfiles/pull/2558) | ✅ Merged |
+| [**pixel-cloud**](https://github.com/FurmanovVitaliy/pixel-cloud) | [Do not retry 404 responses (#11)](https://github.com/FurmanovVitaliy/pixel-cloud/pull/11) | ✅ Merged |
 
 ---
 
