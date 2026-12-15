@@ -89,7 +89,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"You Can Tell Whether A Man Is Clever By His Answers. You Can Tell Whether A Man Is Wise By His Questions."</em> — <strong>Naguib Mahfouz</strong></p>
+<p align="center"><em>"In All Things Of Nature There Is Something Of The Marvelous."</em> — <strong>Aristotle</strong></p>
 <!-- QUOTE_END -->
 
 ---
