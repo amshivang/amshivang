@@ -90,7 +90,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"In All Things Of Nature There Is Something Of The Marvelous."</em> — <strong>Aristotle</strong></p>
+<p align="center"><em>"You Are Responsible For Your Life. You Can&#x27;T Keep Blaming Somebody Else For Your Dysfunction. Life Is Really About Moving On."</em> — <strong>Oprah Winfrey</strong></p>
 <!-- QUOTE_END -->
 
 ---
