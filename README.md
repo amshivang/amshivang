@@ -91,7 +91,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"You Are Responsible For Your Life. You Can&#x27;T Keep Blaming Somebody Else For Your Dysfunction. Life Is Really About Moving On."</em> — <strong>Oprah Winfrey</strong></p>
+<p align="center"><em>"The Will To Win, The Desire To Succeed, The Urge To Reach Your Full Potential... These Are The Keys That Will Unlock The Door To Personal Excellence."</em> — <strong>Confucius</strong></p>
 <!-- QUOTE_END -->
 
 ---
