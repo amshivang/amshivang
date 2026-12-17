@@ -95,7 +95,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Once Spirit Was God, Then It Became Man, And Now It Is Even Becoming Mob."</em> — <strong>Friedrich Nietzsche</strong></p>
+<p align="center"><em>"All My Life Through, The New Sights Of Nature Made Me Rejoice Like A Child."</em> — <strong>Marie Curie</strong></p>
 <!-- QUOTE_END -->
 
 ---
