@@ -67,6 +67,18 @@ All repositories in this portfolio adhere to strict standards of **offline priva
 
 | Repository / Project | Core Domain & Focus | Tech Stack | Status & Links |
 | :--- | :--- | :--- | :---: |
+| [**🛡️ Face Seeker**](https://github.com/amshivang/FaceSeeker) | **Law Enforcement & Forensic Video Surveillance (v2.0)**<br>100% offline, air-gapped target face detector scanning CCTV recordings at 35–50+ FPS with court-ready evidentiary reporting. | C# .NET 8 (WPF MVVM), Python 3.12+ (OpenCV YuNet + SFace), Socket IPC | [![Stars](https://img.shields.io/github/stars/amshivang/FaceSeeker?style=flat-square&color=yellow)](https://github.com/amshivang/FaceSeeker) |
+| [**🔐 SecurePass**](https://github.com/amshivang/securepass) | **Zero-Knowledge Desktop Password Vault (v1.2.1)**<br>Zero-knowledge encrypted credential manager, RFC 6238 TOTP 2FA authenticator, and real-time cryptographic security analyzer. | Electron 44+, Node.js (Crypto), WebCrypto (AES-256-GCM, PBKDF2) | [![Stars](https://img.shields.io/github/stars/amshivang/securepass?style=flat-square&color=yellow)](https://github.com/amshivang/securepass) |
+| [**📚 Programs Compendium**](https://github.com/amshivang/Programs) | **Academic Coursework & Algorithms**<br>Structured collection of 160+ algorithms, low-level pointers, OOP patterns, and data structures in C, C++, Java, and Python. | C11, C++17, Java JDK 17, Python 3 | [![Stars](https://img.shields.io/github/stars/amshivang/Programs?style=flat-square&color=yellow)](https://github.com/amshivang/Programs) |
+
+---
+
+## 🌐 Open Source Contributions
+
+Merged pull requests to upstream open-source projects:
+
+| Project | Contribution | Status |
+| :--- | :--- | :---: |
 | [**ARTEX**](https://github.com/BaaRai/ARTEX) | [Run husky prepare from repo root so the pre-commit hook installs (#776)](https://github.com/BaaRai/ARTEX/pull/776) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Skip the Windows-path navtree test on macOS and Linux (#1694)](https://github.com/gelenmedya/rustyfiles/pull/1694) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The tray icon can be hidden while running in the background (#2558)](https://github.com/gelenmedya/rustyfiles/pull/2558) | ✅ Merged |
@@ -80,9 +92,6 @@ All repositories in this portfolio adhere to strict standards of **offline priva
 | [**pumpfun-discord-alerts**](https://github.com/blixtrade/pumpfun-discord-alerts) | [Reject invalid `--min-dev-buy` and `--interval` values (#7)](https://github.com/blixtrade/pumpfun-discord-alerts/pull/7) | ✅ Merged |
 | [**pixel-cloud**](https://github.com/FurmanovVitaliy/pixel-cloud) | [Do not retry 404 responses (#11)](https://github.com/FurmanovVitaliy/pixel-cloud/pull/11) | ✅ Merged |
 | [**ml-failure-lab**](https://github.com/sricharanreddycheruku/ml-failure-lab) | [Always include `label_distribution` in the check-split report (#122)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/122) | ✅ Merged |
-| [**🛡️ Face Seeker**](https://github.com/amshivang/FaceSeeker) | **Law Enforcement & Forensic Video Surveillance (v2.0)**<br>100% offline, air-gapped target face detector scanning CCTV recordings at 35–50+ FPS with court-ready evidentiary reporting. | C# .NET 8 (WPF MVVM), Python 3.12+ (OpenCV YuNet + SFace), Socket IPC | [![Stars](https://img.shields.io/github/stars/amshivang/FaceSeeker?style=flat-square&color=yellow)](https://github.com/amshivang/FaceSeeker) |
-| [**🔐 SecurePass**](https://github.com/amshivang/securepass) | **Zero-Knowledge Desktop Password Vault (v1.2.1)**<br>Zero-knowledge encrypted credential manager, RFC 6238 TOTP 2FA authenticator, and real-time cryptographic security analyzer. | Electron 44+, Node.js (Crypto), WebCrypto (AES-256-GCM, PBKDF2) | [![Stars](https://img.shields.io/github/stars/amshivang/securepass?style=flat-square&color=yellow)](https://github.com/amshivang/securepass) |
-| [**📚 Programs Compendium**](https://github.com/amshivang/Programs) | **Academic Coursework & Algorithms**<br>Structured collection of 160+ algorithms, low-level pointers, OOP patterns, and data structures in C, C++, Java, and Python. | C11, C++17, Java JDK 17, Python 3 | [![Stars](https://img.shields.io/github/stars/amshivang/Programs?style=flat-square&color=yellow)](https://github.com/amshivang/Programs) |
 
 ---
 
