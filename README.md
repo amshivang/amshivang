@@ -17,6 +17,8 @@
 
 ### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Systems & Security Engineer
 
+<p align="center">B.Tech + M.Tech CSE (Cyber Security) @ UPSIFS · CTF player · Open-source contributor</p>
+
 <p align="center">
   <a href="https://github.com/amshivang">
     <img src="https://komarev.com/ghpvc/?username=amshivang&label=Profile%20views&color=0e75b6&style=flat" alt="amshivang" />
