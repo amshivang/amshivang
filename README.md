@@ -15,7 +15,7 @@
 
 <h1 align="center">Shivang Shukla</h1>
 
-### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Systems & Security Engineer
+### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Penetration Testing | Systems & Security Engineer
 
 <p align="center">Cyber Security student @ UPSIFS · Open-source contributor</p>
 
