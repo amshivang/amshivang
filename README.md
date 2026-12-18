@@ -95,7 +95,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"When a nation is surrounded by weaponized nations, she has to equip herself."</em> — <strong>Abdul Kalam</strong></p>
+<p align="center"><em>"Mickey Mouse Is, To Me, A Symbol Of Independence. He Was A Means To An End."</em> — <strong>Walt Disney</strong></p>
 <!-- QUOTE_END -->
 
 ---
