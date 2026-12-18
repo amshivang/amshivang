@@ -1,6 +1,10 @@
 <div align="center">
 
-<h1 align="center">Shivang Shukla</h1>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00F0FF&center=true&vCenter=true&width=500&lines=Shivang+Shukla" alt="Shivang Shukla" />
+  </a>
+</p>
 
 ### Digital Forensics & Threat Intelligence | Penetration Testing | Security Engineer
 
