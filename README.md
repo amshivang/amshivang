@@ -95,7 +95,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"All My Life Through, The New Sights Of Nature Made Me Rejoice Like A Child."</em> — <strong>Marie Curie</strong></p>
+<p align="center"><em>"When a nation is surrounded by weaponized nations, she has to equip herself."</em> — <strong>Abdul Kalam</strong></p>
 <!-- QUOTE_END -->
 
 ---
