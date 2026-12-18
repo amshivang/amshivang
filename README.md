@@ -96,7 +96,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Mickey Mouse Is, To Me, A Symbol Of Independence. He Was A Means To An End."</em> — <strong>Walt Disney</strong></p>
+<p align="center"><em>"Do not be too hard, lest you be broken; do not be too soft, lest you be squeezed."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
