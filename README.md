@@ -15,7 +15,7 @@
 
 <h1 align="center">Shivang Shukla</h1>
 
-### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Penetration Testing | Systems & Security Engineer
+### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Penetration Testing | Security Engineer
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amshivang/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
@@ -46,7 +46,7 @@ linkwithshivang@gmail.com
 <br>
 
 <p align="center">
-  <code>Digital Forensics</code> • <code>Mobile Forensics</code> • <code>Ethical Hacking</code> • <code>Computer Vision (OpenCV)</code> • <code>Applied Cryptography</code> • <code>OSINT</code> • <code>Network Security</code> • <code>Cyberlaw & BNSS</code>
+  <code>Digital Forensics</code> • <code>Mobile Forensics</code> • <code>Ethical Hacking</code> • <code>Computer Vision (OpenCV)</code> • <code>OSINT</code> • <code>Network Security</code> • <code>IT Act 2000 & DPDP Act</code>
 </p>
 
 ---
