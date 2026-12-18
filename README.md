@@ -38,6 +38,16 @@ linkwithshivang@gmail.com
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
   <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
   <img src="https://img.shields.io/badge/Nessus-00A9CE?style=flat-square" alt="Nessus" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+  <img src="https://img.shields.io/badge/John_the_Ripper-000000?style=flat-square" alt="John the Ripper" />
+  <img src="https://img.shields.io/badge/Hashcat-000000?style=flat-square" alt="Hashcat" />
+  <img src="https://img.shields.io/badge/Hydra-000000?style=flat-square" alt="Hydra" />
+  <img src="https://img.shields.io/badge/Nikto-000000?style=flat-square" alt="Nikto" />
+  <img src="https://img.shields.io/badge/SQLMap-000000?style=flat-square" alt="SQLMap" />
+  <img src="https://img.shields.io/badge/Autopsy-000000?style=flat-square" alt="Autopsy" />
+  <img src="https://img.shields.io/badge/FTK_Imager-000000?style=flat-square" alt="FTK Imager" />
+  <img src="https://img.shields.io/badge/Volatility-000000?style=flat-square" alt="Volatility" />
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
 </p>
 
 <br>
