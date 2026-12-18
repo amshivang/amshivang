@@ -17,7 +17,6 @@
 
 ### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Penetration Testing | Systems & Security Engineer
 
-<p align="center">Cyber Security student @ UPSIFS · Open-source contributor</p>
 
 <p align="center">
   <a href="https://github.com/amshivang">
