@@ -96,7 +96,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Do not be too hard, lest you be broken; do not be too soft, lest you be squeezed."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
+<p align="center"><em>"If all you can do is crawl, start crawling."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
