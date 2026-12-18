@@ -17,7 +17,7 @@
 
 ### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Systems & Security Engineer
 
-<p align="center">B.Tech + M.Tech CSE (Cyber Security) @ UPSIFS · CTF player · Open-source contributor</p>
+<p align="center">Cyber Security student @ UPSIFS · Open-source contributor</p>
 
 <p align="center">
   <a href="https://github.com/amshivang">
