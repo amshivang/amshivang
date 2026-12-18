@@ -46,7 +46,7 @@ linkwithshivang@gmail.com
 <br>
 
 <p align="center">
-  <code>Digital Forensics</code> • <code>Mobile Forensics</code> • <code>Ethical Hacking</code> • <code>Computer Vision (OpenCV)</code> • <code>OSINT</code> • <code>Network Security</code> • <code>IT Act 2000 & DPDP Act</code>
+  <code>Digital Forensics</code> • <code>Mobile Forensics</code> • <code>Ethical Hacking</code> • <code>OSINT</code> • <code>Network Security</code> • <code>IT Act 2000 & DPDP Act</code>
 </p>
 
 ---
