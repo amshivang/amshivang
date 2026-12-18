@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=500&lines=Hi+there%2C+I%27m+Shivang!+%F0%9F%90%8B" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Hi+there%2C+I%27m+Shivang!+%F0%9F%90%8B" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,29 +17,19 @@
 
 ### Cybersecurity Scholar | Digital Forensics & Threat Intelligence | Penetration Testing | Systems & Security Engineer
 
-
 <p align="center">
-  <a href="https://github.com/amshivang">
-    <img src="https://komarev.com/ghpvc/?username=amshivang&label=Profile%20views&color=0e75b6&style=flat" alt="amshivang" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/amshivang/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/swiftlysurreal/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.linkedin.com/in/amshivang/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://www.instagram.com/swiftlysurreal/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>&nbsp;
+  <a href="https://github.com/amshivang"><img src="https://komarev.com/ghpvc/?username=amshivang&label=Profile%20views&color=0e75b6&style=flat-square" alt="amshivang" /></a>
 </p>
 
 <p align="center">
   📧 <strong>Email</strong> — <a href="mailto:linkwithshivang@gmail.com">linkwithshivang@gmail.com</a>
 </p>
 
-<div align="center">
-
 ```text
 linkwithshivang@gmail.com
 ```
-
-</div>
 
 </div>
 
@@ -49,27 +39,15 @@ linkwithshivang@gmail.com
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cs,cpp,c,java,ts,js,electron,threejs,kali,git,github,vscode,html,css&perline=15" alt="Skill Icons" />
+    <img src="https://skillicons.dev/icons?i=py,cs,cpp,c,java,ts,js,electron,threejs,kali,git,github,vscode,html,css&perline=8" alt="Skill Icons" />
   </a>
 </p>
+
+<br>
 
 <p align="center">
   <code>Digital Forensics</code> • <code>Mobile Forensics</code> • <code>Ethical Hacking</code> • <code>Computer Vision (OpenCV)</code> • <code>Applied Cryptography</code> • <code>OSINT</code> • <code>Network Security</code> • <code>Cyberlaw & BNSS</code>
 </p>
-
----
-
-## 📈 Activity & Contribution Telemetry
-
-<div align="center">
-  <img src="activity-graph/activity-graph.svg?v=2" alt="Shivang's Contribution Chart" width="98%" />
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=amshivang&theme=radical&background=0D1117&hide_border=true" alt="GitHub Streak" />
-</div>
 
 ---
 
@@ -79,9 +57,9 @@ All repositories in this portfolio adhere to strict standards of **offline priva
 
 | Repository / Project | Core Domain & Focus | Tech Stack | Status & Links |
 | :--- | :--- | :--- | :---: |
-| [**🛡️ Face Seeker**](https://github.com/amshivang/FaceSeeker) | **Law Enforcement & Forensic Video Surveillance (v2.0)**<br>100% offline, air-gapped target face detector scanning CCTV recordings at 35–50+ FPS with court-ready evidentiary reporting. | C# .NET 8 (WPF MVVM), Python 3.12+ (OpenCV YuNet + SFace), Socket IPC | [![Stars](https://img.shields.io/github/stars/amshivang/FaceSeeker?style=flat-square&color=yellow)](https://github.com/amshivang/FaceSeeker) |
-| [**🔐 SecurePass**](https://github.com/amshivang/securepass) | **Zero-Knowledge Desktop Password Vault (v1.2.1)**<br>Zero-knowledge encrypted credential manager, RFC 6238 TOTP 2FA authenticator, and real-time cryptographic security analyzer. | Electron 44+, Node.js (Crypto), WebCrypto (AES-256-GCM, PBKDF2) | [![Stars](https://img.shields.io/github/stars/amshivang/securepass?style=flat-square&color=yellow)](https://github.com/amshivang/securepass) |
-| [**📚 Programs Compendium**](https://github.com/amshivang/Programs) | **Academic Coursework & Algorithms**<br>Structured collection of 160+ algorithms, low-level pointers, OOP patterns, and data structures in C, C++, Java, and Python. | C11, C++17, Java JDK 17, Python 3 | [![Stars](https://img.shields.io/github/stars/amshivang/Programs?style=flat-square&color=yellow)](https://github.com/amshivang/Programs) |
+| [**🛡️ Face Seeker**](https://github.com/amshivang/FaceSeeker) | **Law Enforcement & Forensic Video Surveillance (v2.0)**<br>100% offline, air-gapped target face detector scanning CCTV recordings at 35–50+ FPS with court-ready evidentiary reporting. | C# .NET 8 (WPF MVVM), Python 3.12+ (OpenCV YuNet + SFace), Socket IPC | [![Stars](https://img.shields.io/github/stars/amshivang/FaceSeeker?style=flat-square&color=e3b341&labelColor=161b22)](https://github.com/amshivang/FaceSeeker) |
+| [**🔐 SecurePass**](https://github.com/amshivang/securepass) | **Zero-Knowledge Desktop Password Vault (v1.2.1)**<br>Zero-knowledge encrypted credential manager, RFC 6238 TOTP 2FA authenticator, and real-time cryptographic security analyzer. | Electron 44+, Node.js (Crypto), WebCrypto (AES-256-GCM, PBKDF2) | [![Stars](https://img.shields.io/github/stars/amshivang/securepass?style=flat-square&color=e3b341&labelColor=161b22)](https://github.com/amshivang/securepass) |
+| [**📚 Programs Compendium**](https://github.com/amshivang/Programs) | **Academic Coursework & Algorithms**<br>Structured collection of 160+ algorithms, low-level pointers, OOP patterns, and data structures in C, C++, Java, and Python. | C11, C++17, Java JDK 17, Python 3 | [![Stars](https://img.shields.io/github/stars/amshivang/Programs?style=flat-square&color=e3b341&labelColor=161b22)](https://github.com/amshivang/Programs) |
 
 ---
 
@@ -107,16 +85,34 @@ Merged pull requests to upstream open-source projects:
 
 ---
 
+## 📈 Activity & Contribution Telemetry
+
+<div align="center">
+  <img src="activity-graph/activity-graph.svg?v=2" alt="Shivang's Contribution Chart" width="100%" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=amshivang&theme=dark&background=0D1117&hide_border=true&ring=2F81F7&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" width="460" />
+</div>
+
+<br>
+
+---
+
 <!-- QUOTE_START -->
 <p align="center"><em>"If all you can do is crawl, start crawling."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
 
+<br>
+
 <div align="center">
   <a href="https://buymeacoffee.com/amshivang">
-    <img src="https://raw.githubusercontent.com/amshivang/amshivang/main/qr-code.png" alt="Buy Me A Coffee" width="200">
+    <img src="https://raw.githubusercontent.com/amshivang/amshivang/main/qr-code.png" alt="Buy Me A Coffee" width="150">
   </a>
-  <br>
+  <br><br>
   <strong><a href="https://buymeacoffee.com/amshivang">Support my open-source engineering work on Buy Me A Coffee! ☕</a></strong>
 </div>
