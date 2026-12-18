@@ -91,6 +91,7 @@ Merged pull requests to upstream open-source projects:
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Restart and shut down can skip the confirmation question (#3388)](https://github.com/gelenmedya/rustyfiles/pull/3388) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The Dock asks again when the shell is slow with the pins (#3465)](https://github.com/gelenmedya/rustyfiles/pull/3465) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Right-clicking Start no longer opens the Start panel too (#3473)](https://github.com/gelenmedya/rustyfiles/pull/3473) | ✅ Merged |
+| [**slop-check**](https://github.com/tisankanj/slop-check) | [Read space-separated rule ids after slop-check-ignore (#218)](https://github.com/tisankanj/slop-check/pull/218) | ✅ Merged |
 
 ---
 
