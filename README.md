@@ -103,7 +103,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"There is no nobility with bad manners."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
+<p align="center"><em>"I know you&#x27;re tired but come, this is the way."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
