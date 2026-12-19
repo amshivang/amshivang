@@ -103,7 +103,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"For Where God Built A Church, There The Devil Would Also Build A Chapel."</em> — <strong>Martin Luther</strong></p>
+<p align="center"><em>"There is no nobility with bad manners."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
