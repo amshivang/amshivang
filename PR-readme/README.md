@@ -23,56 +23,56 @@ All 14 of my merged pull requests to upstream open-source projects, biggest proj
 
 ### ARTEX #776
 
-The pre-commit hook never ran. The install script ran inside the web folder, where the hook tool could not find the project folder, so it gave up quietly. I changed the script to run from the project root and point at the web hooks. Now the hook installs and runs on every commit.
+The pre-commit hook was not running at all. Husky was being set up from inside the web folder, so it could not find the git folder and just failed silently. I moved the setup to the repo root and pointed it at the web hooks. After that the hook installs properly and runs before commits.
 
 ### rustyfiles #1694
 
-One test used Windows folder paths, so it failed on Mac and Linux even though the real code was fine. On those systems a backslash is a normal character, so the path check never matched. I marked the test to run only on Windows, like the other Windows tests in the same file.
+A test that checks Windows paths was failing on macOS and Linux. That makes sense, because a backslash means nothing special there, so the check never matched. The app code was fine, it was only the test. I limited that test to Windows, same as the others in that file.
 
 ### rustyfiles #2558
 
-The tray icon was tied to background mode, so hiding the icon also turned background running off. I added a separate switch in Settings to hide the icon while the app keeps running in the background. The switch is off by default, so nothing changes for people who do not use it.
+Before this, hiding the tray icon also switched off background mode. Both things were tied to the same setting. I added a separate option in Settings, so you can hide the icon and still keep the app running in the background. It stays off by default.
 
 ### rustyfiles #3388
 
-Restart and Shut down always asked for confirmation first, and there was no way to turn that question off. I added a switch on the Dock settings page. With the switch on, both actions run at once, and the running Dock picks up the change without a restart.
+Restart and Shut down from the Dock always asked "are you sure" first, with no way to turn it off. I put a switch on the Dock settings page for it. Turn it on and both actions happen straight away. The Dock picks the change up live, no restart needed.
 
 ### rustyfiles #3465
 
-On my PC the Dock showed only running apps and none of my pinned apps. The app asked Windows for the taskbar pins once, waited 15 seconds, and gave up if the answer was slow. I made it ask up to three times with a short pause between tries. A slow answer no longer skips the pins.
+This one I hit myself. The Dock showed my running apps but none of my pinned ones. It turned out the app asked Windows for the taskbar pins once, waited 15 seconds, and if the reply was slow it just gave up. Now it tries up to three times with a short gap in between.
 
 ### rustyfiles #3473
 
-Right-clicking the Start button opened the system menu and the Start panel at the same time. The click handler reacted to every click, including right clicks. I made it check the click first, so only a left click, a key, or a short touch opens the panel. The search button next to it had the same problem and got the same check.
+Right-clicking Start opened the system menu and the Start panel together. The click handler was reacting to right clicks too, not just left ones. I added a check so only a left click (or a key press or short touch) opens the panel. The search button beside it had the same bug, so I fixed that as well.
 
 ### CTFd #3163
 
-The cache folder from the code checker was being sent with every Docker build, even though the project already ignored it in Git. I added the folder to the Docker ignore file, following the pattern already used there. Builds now skip those cache files.
+The ruff cache folder was going into every Docker build. Git already ignored it, but Docker did not. I added it to the dockerignore file, following the entries already there, so builds skip it now.
 
 ### Open Suite #40
 
-Opening a project file loaded saved Java objects with no check on what classes were inside. A harmful file could create objects the app never meant to load. I added a strict list of allowed classes on every place that reads a project file. Anything outside the list now stops the file from opening.
+Project files were loaded without checking what classes were inside them. A bad file could get the app to create objects it should never load. I added an allowlist of classes at every place that reads a project file. If a file contains anything outside that list, it will not open.
 
 ### CrossGL #5119
 
-Some math functions for length, distance, and direction only worked with decimal numbers in CUDA and HIP. When the input was a whole number, the generated code did not compile. I made the code convert whole numbers to decimals before calling those functions. Integer inputs now produce code that compiles.
+In CUDA and HIP, functions like length and distance only accept float values. If you passed integers, the generated code would not compile. I made the translator convert integer inputs to float first. Integer code compiles fine now.
 
 ### slop-check #218
 
-A comment could name rules to skip on a line, but only the first rule was read when the names were separated by spaces. The rest were still reported. I made it keep reading rule names while each word is a real rule, and stop at the first word that is not. Normal comments after the rule names still work as before.
+You can tell slop-check to ignore certain rules on a line by naming them in a comment. With space-separated names, only the first one was being read and the rest still got reported. Now it keeps reading names as long as each word is a real rule id, and stops at the first word that is not. Ordinary comment text after the ids still works.
 
 ### pumpfun-discord-alerts #7
 
-A typing mistake in two command options was ignored, and the tool quietly ran with the default values. I added a check at the start that both values are valid numbers in the allowed range. A wrong value now stops the tool with a clear error naming the option and the value it got.
+If you typed a wrong value for the min-dev-buy or interval option, the tool said nothing and ran with the defaults. I added a check at startup for both values. A bad value now stops the tool with an error that names the option and what you gave it.
 
 ### pixel-cloud #11
 
-Opening a game page that does not exist left the user on a loading spinner for a few seconds. The app retried the failed request twice, even though the page was simply missing. I made it stop retrying when the server says the page is not found. Real server errors and network problems still retry as before.
+Opening a game page that does not exist left you staring at a loading spinner. The app was retrying the request twice, which makes no sense when the page is simply not there. It no longer retries on a 404. Server errors and network failures still get retried like before.
 
 ### ml-failure-lab #122
 
-The split-check report was missing one key when no label column was given, while other missing parts were shown as empty. Any script reading the report needed a special case for this. I made the report always include the label distribution key, empty when there is no label column. The printed output stayed the same.
+The check-split report dropped the label distribution key when no label column was given. Other missing parts showed up as empty, so this one was inconsistent, and scripts reading the report needed a special case for it. The key is always there now, empty when there is no label column. The printed output did not change.
 
 ### session-bridge #26
 
-Shortening text with a limit of zero or less gave wrong results, and one case returned the full text instead of nothing. I made both functions return an empty string when the limit is zero or below. Normal positive limits behave exactly as before.
+Truncating text with a limit of zero or less gave wrong results. In one case it returned the full text when it should have returned nothing. Both functions now return an empty string for a zero or negative limit. Positive limits work the same as before.
