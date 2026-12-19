@@ -103,7 +103,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"I know you&#x27;re tired but come, this is the way."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"Your heart is the size of an ocean. Go find yourself in its hidden depths."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
