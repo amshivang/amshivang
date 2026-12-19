@@ -83,7 +83,7 @@ Merged pull requests to upstream open-source projects:
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Restart and shut down can skip the confirmation question (#3388)](https://github.com/gelenmedya/rustyfiles/pull/3388) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The Dock asks again when the shell is slow with the pins (#3465)](https://github.com/gelenmedya/rustyfiles/pull/3465) | ✅ Merged |
 
-[See all 14 merged PRs](PR-readme/README.md)
+[Total PRs merged: 14](PR-readme/)
 
 ---
 
