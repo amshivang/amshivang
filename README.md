@@ -73,6 +73,8 @@ All repositories in this portfolio adhere to strict standards of **offline priva
 
 Merged pull requests to upstream open-source projects:
 
+### Top Five PRs
+
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
 | [**ARTEX**](https://github.com/BaaRai/ARTEX) | [Run husky prepare from repo root so the pre-commit hook installs (#776)](https://github.com/BaaRai/ARTEX/pull/776) | ✅ Merged |
@@ -81,7 +83,7 @@ Merged pull requests to upstream open-source projects:
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Restart and shut down can skip the confirmation question (#3388)](https://github.com/gelenmedya/rustyfiles/pull/3388) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The Dock asks again when the shell is slow with the pins (#3465)](https://github.com/gelenmedya/rustyfiles/pull/3465) | ✅ Merged |
 
-[See the other 9 merged PRs](PR/README.md) (14 merged in total)
+[See all 14 merged PRs](PR-readme/README.md)
 
 ---
 
