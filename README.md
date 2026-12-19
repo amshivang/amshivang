@@ -73,15 +73,15 @@ All repositories in this portfolio adhere to strict standards of **offline priva
 
 Merged pull requests to upstream open-source projects:
 
-### Top Five PRs
+### Top Five Projects
 
-| Project | Contribution | Status |
-| :--- | :--- | :---: |
-| [**ARTEX**](https://github.com/BaaRai/ARTEX) | [Run husky prepare from repo root so the pre-commit hook installs (#776)](https://github.com/BaaRai/ARTEX/pull/776) | ✅ Merged |
-| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Skip the Windows-path navtree test on macOS and Linux (#1694)](https://github.com/gelenmedya/rustyfiles/pull/1694) | ✅ Merged |
-| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The tray icon can be hidden while running in the background (#2558)](https://github.com/gelenmedya/rustyfiles/pull/2558) | ✅ Merged |
-| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Restart and shut down can skip the confirmation question (#3388)](https://github.com/gelenmedya/rustyfiles/pull/3388) | ✅ Merged |
-| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The Dock asks again when the shell is slow with the pins (#3465)](https://github.com/gelenmedya/rustyfiles/pull/3465) | ✅ Merged |
+| Project | Merged PRs |
+| :--- | :--- |
+| [**ARTEX**](https://github.com/BaaRai/ARTEX) | [#776](https://github.com/BaaRai/ARTEX/pull/776) Run husky prepare from repo root so the pre-commit hook installs |
+| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [#1694](https://github.com/gelenmedya/rustyfiles/pull/1694) Skip the Windows-path navtree test on macOS and Linux<br>[#2558](https://github.com/gelenmedya/rustyfiles/pull/2558) The tray icon can be hidden while running in the background<br>[#3388](https://github.com/gelenmedya/rustyfiles/pull/3388) Restart and shut down can skip the confirmation question<br>[#3465](https://github.com/gelenmedya/rustyfiles/pull/3465) The Dock asks again when the shell is slow with the pins<br>[#3473](https://github.com/gelenmedya/rustyfiles/pull/3473) Right-clicking Start no longer opens the Start panel too |
+| [**CTFd**](https://github.com/CTFd/CTFd) | [#3163](https://github.com/CTFd/CTFd/pull/3163) Add `.ruff_cache` to `.dockerignore` |
+| [**Open Suite**](https://github.com/scottsturrock/open-suite) | [#40](https://github.com/scottsturrock/open-suite/pull/40) Enforce ObjectInputFilter allowlist on project file deserialization |
+| [**CrossGL**](https://github.com/CrossGL/crosstl) | [#5119](https://github.com/CrossGL/crosstl/pull/5119) Lower integer geometric builtins through float in CUDA and HIP |
 
 [Total PRs merged: 14](PR-readme/)
 
