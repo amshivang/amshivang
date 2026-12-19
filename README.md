@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Do not overeat; that invites disease."</em> — <strong>Umar ibn Al-Khattāb (R.A)</strong></p>
+<p align="center"><em>"I learned that every mortal will taste death. But only some will taste life."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
