@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"The Superior Man Acts Before He Speaks, And Afterwards Speaks According To His Action."</em> — <strong>Confucius</strong></p>
+<p align="center"><em>"In your light I learn how to love."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
