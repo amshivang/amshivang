@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"I learned that every mortal will taste death. But only some will taste life."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"The Superior Man Acts Before He Speaks, And Afterwards Speaks According To His Action."</em> — <strong>Confucius</strong></p>
 <!-- QUOTE_END -->
 
 ---
