@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"In your light I learn how to love."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"He who is not impressed by sound advice, lacks faith."</em> — <strong>Abu Bakr (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
