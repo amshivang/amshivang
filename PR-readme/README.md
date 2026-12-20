@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 14 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 15 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -18,6 +18,7 @@ All 14 of my merged pull requests to upstream open-source projects, biggest proj
 | [**pixel-cloud**](https://github.com/FurmanovVitaliy/pixel-cloud) | [Do not retry 404 responses (#11)](https://github.com/FurmanovVitaliy/pixel-cloud/pull/11) | ✅ Merged |
 | [**ml-failure-lab**](https://github.com/sricharanreddycheruku/ml-failure-lab) | [Always include `label_distribution` in the check-split report (#122)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/122) | ✅ Merged |
 | [**session-bridge**](https://github.com/jordanrburger/session-bridge) | [Return empty string for non-positive truncate limits (#26)](https://github.com/jordanrburger/session-bridge/pull/26) | ✅ Merged |
+| [**agenteval**](https://github.com/lokesh75-kank/agenteval) | [Count each relevant document once in recallAtK (#51)](https://github.com/lokesh75-kank/agenteval/pull/51) | ✅ Merged |
 
 ## What each pull request did
 
@@ -76,3 +77,7 @@ The check-split report dropped the label distribution key when no label column w
 ### session-bridge #26
 
 Truncating text with a limit of zero or less gave wrong results. In one case it returned the full text when it should have returned nothing. Both functions now return an empty string for a zero or negative limit. Positive limits work the same as before.
+
+### agenteval #51
+
+recallAtK could come back above 1, which should never happen for this metric. If the same relevant document showed up twice in the top results, it got counted twice. The top results now go through a Set before counting, so each document counts once. The cutoff still applies first, so a document sitting just outside the top K stays out.
