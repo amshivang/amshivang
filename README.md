@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"He who is not impressed by sound advice, lacks faith."</em> — <strong>Abu Bakr (R.A)</strong></p>
+<p align="center"><em>"Your longing for ME is my message to you, All your attempts to reach ME, Are in reality MY attempts to reach you."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
