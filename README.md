@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield."</em> — <strong>Warren Buffett</strong></p>
+<p align="center"><em>"The only truly secure system is one that is powered off, cast in a block of concrete, and sealed in a lead-lined room."</em> — <strong>Gene Spafford</strong></p>
 <!-- QUOTE_END -->
 
 ---
