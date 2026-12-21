@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 16 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 17 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -18,6 +18,7 @@ All 16 of my merged pull requests to upstream open-source projects, biggest proj
 | [**pumpfun-discord-alerts**](https://github.com/blixtrade/pumpfun-discord-alerts) | [Reject invalid `--min-dev-buy` and `--interval` values (#7)](https://github.com/blixtrade/pumpfun-discord-alerts/pull/7) | ✅ Merged |
 | [**pixel-cloud**](https://github.com/FurmanovVitaliy/pixel-cloud) | [Do not retry 404 responses (#11)](https://github.com/FurmanovVitaliy/pixel-cloud/pull/11) | ✅ Merged |
 | [**ml-failure-lab**](https://github.com/sricharanreddycheruku/ml-failure-lab) | [Always include `label_distribution` in the check-split report (#122)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/122) | ✅ Merged |
+| [**codemind**](https://github.com/Tuhin-SnapD/codemind) | [Index every stacked route decorator (#49)](https://github.com/Tuhin-SnapD/codemind/pull/49) | ✅ Merged |
 | [**session-bridge**](https://github.com/jordanrburger/session-bridge) | [Return empty string for non-positive truncate limits (#26)](https://github.com/jordanrburger/session-bridge/pull/26) | ✅ Merged |
 | [**agenteval**](https://github.com/lokesh75-kank/agenteval) | [Count each relevant document once in recallAtK (#51)](https://github.com/lokesh75-kank/agenteval/pull/51) | ✅ Merged |
 
@@ -78,6 +79,10 @@ Opening a game page that does not exist left you staring at a loading spinner. T
 ### ml-failure-lab #122
 
 The check-split report dropped the label distribution key when no label column was given. Other missing parts showed up as empty, so this one was inconsistent, and scripts reading the report needed a special case for it. The key is always there now, empty when there is no label column. The printed output did not change.
+
+### codemind #49
+
+A handler can have more than one route decorator stacked on it, like a main path and an old alias. Only the first one was getting indexed, so the alias never showed up in the traces. I changed the search to collect every match instead of stopping at the first. Single-decorator handlers work the same as before.
 
 ### session-bridge #26
 
