@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Be Happy For This Moment. This Moment Is Your Life."</em> — <strong>Omar Khayyam</strong></p>
+<p align="center"><em>"Courage Is What It Takes To Stand Up And Speak; Courage Is Also What It Takes To Sit Down And Listen."</em> — <strong>Winston Churchill</strong></p>
 <!-- QUOTE_END -->
 
 ---
