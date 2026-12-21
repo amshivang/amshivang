@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Courage Is What It Takes To Stand Up And Speak; Courage Is Also What It Takes To Sit Down And Listen."</em> — <strong>Winston Churchill</strong></p>
+<p align="center"><em>"In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield."</em> — <strong>Warren Buffett</strong></p>
 <!-- QUOTE_END -->
 
 ---
