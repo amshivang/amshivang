@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Friendship is the hardest thing in the world to explain. It&#x27;s not something you learn in school. But if you haven&#x27;t learned the meaning of friendship, you really haven&#x27;t learned anything."</em> — <strong>Muhammad Ali</strong></p>
+<p align="center"><em>"A Casual Stroll Through The Lunatic Asylum Shows That Faith Does Not Prove Anything."</em> — <strong>Friedrich Nietzsche</strong></p>
 <!-- QUOTE_END -->
 
 ---
