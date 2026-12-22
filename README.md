@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"The only truly secure system is one that is powered off, cast in a block of concrete, and sealed in a lead-lined room."</em> — <strong>Gene Spafford</strong></p>
+<p align="center"><em>"Be A Yardstick Of Quality. Some People Aren&#x27;T Used To An Environment Where Excellence Is Expected."</em> — <strong>Steve Jobs</strong></p>
 <!-- QUOTE_END -->
 
 ---
