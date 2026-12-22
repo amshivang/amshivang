@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 17 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 18 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -21,6 +21,7 @@ All 17 of my merged pull requests to upstream open-source projects, biggest proj
 | [**codemind**](https://github.com/Tuhin-SnapD/codemind) | [Index every stacked route decorator (#49)](https://github.com/Tuhin-SnapD/codemind/pull/49) | ✅ Merged |
 | [**session-bridge**](https://github.com/jordanrburger/session-bridge) | [Return empty string for non-positive truncate limits (#26)](https://github.com/jordanrburger/session-bridge/pull/26) | ✅ Merged |
 | [**agenteval**](https://github.com/lokesh75-kank/agenteval) | [Count each relevant document once in recallAtK (#51)](https://github.com/lokesh75-kank/agenteval/pull/51) | ✅ Merged |
+| [**camelguard**](https://github.com/aniketatgithub/camelguard) | [Name the step for an empty ask prompt (#48)](https://github.com/aniketatgithub/camelguard/pull/48) | ✅ Merged |
 
 ## What each pull request did
 
@@ -91,3 +92,7 @@ Truncating text with a limit of zero or less gave wrong results. In one case it 
 ### agenteval #51
 
 recallAtK could come back above 1, which should never happen for this metric. If the same relevant document showed up twice in the top results, it got counted twice. The top results now go through a Set before counting, so each document counts once. The cutoff still applies first, so a document sitting just outside the top K stays out.
+
+### camelguard #48
+
+If a step had an empty ask prompt, the error did not say which step it came from. The parser was stopping it before the plan check ever saw it. Now the empty prompt reaches that check, and the error names the step. This works in normal output and in JSON mode.
