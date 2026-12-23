@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Spread Love Everywhere You Go. Let No One Ever Come To You Without Leaving Happier."</em> — <strong>Mother Teresa</strong></p>
+<p align="center"><em>"I Want To Know All Gods Thoughts; All The Rest Are Just Details."</em> — <strong>Albert Einstein</strong></p>
 <!-- QUOTE_END -->
 
 ---
