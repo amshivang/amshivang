@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"I Went To The Bank And Proposed That They Lend Money To The Poor People. The Bankers Almost Fell Over."</em> — <strong>Muhammad Yunus</strong></p>
+<p align="center"><em>"The Way You See People Is The Way You Treat Them."</em> — <strong>Zig Ziglar</strong></p>
 <!-- QUOTE_END -->
 
 ---
