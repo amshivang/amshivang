@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Imagination Will Often Carry Us To Worlds That Never Were. But Without It We Go Nowhere."</em> — <strong>Carl Sagan</strong></p>
+<p align="center"><em>"I Have A Theory That The Truth Is Never Told During The Nine-To-Five Hours."</em> — <strong>Hunter S. Thompson</strong></p>
 <!-- QUOTE_END -->
 
 ---
