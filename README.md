@@ -83,7 +83,7 @@ Merged pull requests to upstream open-source projects:
 | [**Open Suite**](https://github.com/scottsturrock/open-suite) | [#40](https://github.com/scottsturrock/open-suite/pull/40) Enforce ObjectInputFilter allowlist on project file deserialization |
 | [**CrossGL**](https://github.com/CrossGL/crosstl) | [#5119](https://github.com/CrossGL/crosstl/pull/5119) Lower integer geometric builtins through float in CUDA and HIP |
 
-[Total PRs merged: 19](PR-readme/)
+[Total PRs merged: 20](PR-readme/)
 
 ---
 
