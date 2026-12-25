@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Kindness Is The Language Which The Deaf Can Hear And The Blind Can See."</em> — <strong>Mark Twain</strong></p>
+<p align="center"><em>"Chains Of Habit Are Too Light To Be Felt Until They Are Too Heavy To Be Broken."</em> — <strong>Warren Buffett</strong></p>
 <!-- QUOTE_END -->
 
 ---
