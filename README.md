@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"When a man puts me a question, I judge of his intelligence."</em> — <strong>Umar ibn Al-Khattāb (R.A)</strong></p>
+<p align="center"><em>"Kindness Is The Language Which The Deaf Can Hear And The Blind Can See."</em> — <strong>Mark Twain</strong></p>
 <!-- QUOTE_END -->
 
 ---
