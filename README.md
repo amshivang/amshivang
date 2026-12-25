@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Chains Of Habit Are Too Light To Be Felt Until They Are Too Heavy To Be Broken."</em> — <strong>Warren Buffett</strong></p>
+<p align="center"><em>"Be afraid of a dignified man when he is hungry and a wicked man when his belly is full."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
