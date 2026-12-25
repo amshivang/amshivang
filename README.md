@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"The Way You See People Is The Way You Treat Them."</em> — <strong>Zig Ziglar</strong></p>
+<p align="center"><em>"When a man puts me a question, I judge of his intelligence."</em> — <strong>Umar ibn Al-Khattāb (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
