@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Body is purified by water. Ego by tears. Intellect is purified by knowledge. And soul is purified with love."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
+<p align="center"><em>"It&#x27;s not bragging if you can back it up."</em> — <strong>Muhammad Ali</strong></p>
 <!-- QUOTE_END -->
 
 ---
