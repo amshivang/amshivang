@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 21 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 22 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -12,6 +12,7 @@ All 21 of my merged pull requests to upstream open-source projects, biggest proj
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Right-clicking Start no longer opens the Start panel too (#3473)](https://github.com/gelenmedya/rustyfiles/pull/3473) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Columns view shows new files when you click the parent again (#4355)](https://github.com/gelenmedya/rustyfiles/pull/4355) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Dragged files keep the order they are shown in (#5193)](https://github.com/gelenmedya/rustyfiles/pull/5193) | ✅ Merged |
+| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Sixteen more settings are named in the Changed list (#6172)](https://github.com/gelenmedya/rustyfiles/pull/6172) | ✅ Merged |
 | [**CTFd**](https://github.com/CTFd/CTFd) | [Add `.ruff_cache` to `.dockerignore` (#3163)](https://github.com/CTFd/CTFd/pull/3163) | ✅ Merged |
 | [**Open Suite**](https://github.com/scottsturrock/open-suite) | [Enforce ObjectInputFilter allowlist on project file deserialization (#40)](https://github.com/scottsturrock/open-suite/pull/40) | ✅ Merged |
 | [**CrossGL**](https://github.com/CrossGL/crosstl) | [Lower integer geometric builtins through float in CUDA and HIP (#5119)](https://github.com/CrossGL/crosstl/pull/5119) | ✅ Merged |
@@ -59,6 +60,10 @@ In Columns view, I made a file in a folder and clicked the parent column, but th
 ### rustyfiles #5193
 
 Dragging files 1, 2, 3, 10 and 11 out of the desktop or the Recent list handed them over as 1, 10, 11, 2, 3. Those two drag paths sorted by name instead of using the order on screen. Now both follow the shown order, and Recent starts from the row you grabbed, same as folder drags already did.
+
+### rustyfiles #6172
+
+Settings has a Changed list that names what you changed on a page and lets you reset each one. Sixteen settings had no title in the list, so changing them only added to a count of unnamed changes. I added their titles, copied from the rows that write each field. They now show up by name with a reset of their own.
 
 ### CTFd #3163
 
