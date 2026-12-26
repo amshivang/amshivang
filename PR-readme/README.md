@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 22 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 23 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -13,6 +13,7 @@ All 22 of my merged pull requests to upstream open-source projects, biggest proj
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Columns view shows new files when you click the parent again (#4355)](https://github.com/gelenmedya/rustyfiles/pull/4355) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Dragged files keep the order they are shown in (#5193)](https://github.com/gelenmedya/rustyfiles/pull/5193) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Sixteen more settings are named in the Changed list (#6172)](https://github.com/gelenmedya/rustyfiles/pull/6172) | ✅ Merged |
+| [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Thirteen more settings are named in the Changed list (#6217)](https://github.com/gelenmedya/rustyfiles/pull/6217) | ✅ Merged |
 | [**CTFd**](https://github.com/CTFd/CTFd) | [Add `.ruff_cache` to `.dockerignore` (#3163)](https://github.com/CTFd/CTFd/pull/3163) | ✅ Merged |
 | [**Open Suite**](https://github.com/scottsturrock/open-suite) | [Enforce ObjectInputFilter allowlist on project file deserialization (#40)](https://github.com/scottsturrock/open-suite/pull/40) | ✅ Merged |
 | [**CrossGL**](https://github.com/CrossGL/crosstl) | [Lower integer geometric builtins through float in CUDA and HIP (#5119)](https://github.com/CrossGL/crosstl/pull/5119) | ✅ Merged |
@@ -64,6 +65,10 @@ Dragging files 1, 2, 3, 10 and 11 out of the desktop or the Recent list handed t
 ### rustyfiles #6172
 
 Settings has a Changed list that names what you changed on a page and lets you reset each one. Sixteen settings had no title in the list, so changing them only added to a count of unnamed changes. I added their titles, copied from the rows that write each field. They now show up by name with a reset of their own.
+
+### rustyfiles #6217
+
+The Changed list still missed thirteen settings, mostly sliders. Their names and the code that writes each one sit in separate places, so there was no simple way to match them up. I matched them through the shared option each pair belongs to. Changing any of those sliders now shows its name in the list, with a reset beside it.
 
 ### CTFd #3163
 
