@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 20 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 21 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -24,6 +24,8 @@ All 20 of my merged pull requests to upstream open-source projects, biggest proj
 | [**agenteval**](https://github.com/lokesh75-kank/agenteval) | [Count each relevant document once in recallAtK (#51)](https://github.com/lokesh75-kank/agenteval/pull/51) | ✅ Merged |
 | [**camelguard**](https://github.com/aniketatgithub/camelguard) | [Name the step for an empty ask prompt (#48)](https://github.com/aniketatgithub/camelguard/pull/48) | ✅ Merged |
 | [**superbstring**](https://github.com/sharjeelfaiq/superbstring) | [Keep blank lines in removeDuplicateLines (#48)](https://github.com/sharjeelfaiq/superbstring/pull/48) | ✅ Merged |
+
+| [**stem-splitter**](https://github.com/hmcelik/stem-splitter) | [Replace a mismatched audio extension on save instead of appending (#24)](https://github.com/hmcelik/stem-splitter/pull/24) | ✅ Merged |
 
 ## What each pull request did
 
@@ -106,3 +108,7 @@ If a step had an empty ask prompt, the error did not say which step it came from
 ### superbstring #48
 
 removeDuplicateLines treated blank lines as duplicates, so the second blank line in a text was dropped and the paragraphs ran together. Blank lines are kept as they are now. When a repeated line is removed, the extra blank line it would have left behind goes too.
+
+### stem-splitter #24
+
+Saving a stem as FLAC when the name still ended in .wav gave a file with two extensions, and the saved message showed the wrong name. A known audio extension is now replaced when it does not match the chosen format. Dots in a title like Song Pt.2 stay where they are, and the message shows the real file name.
