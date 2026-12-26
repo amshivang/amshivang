@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"It&#x27;s not bragging if you can back it up."</em> — <strong>Muhammad Ali</strong></p>
+<p align="center"><em>"Do Not Impose On Others What You Yourself Do Not Desire."</em> — <strong>Confucius</strong></p>
 <!-- QUOTE_END -->
 
 ---
