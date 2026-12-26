@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Do Not Impose On Others What You Yourself Do Not Desire."</em> — <strong>Confucius</strong></p>
+<p align="center"><em>"To Love Another Person Is To See The Face Of God."</em> — <strong>Victor Hugo</strong></p>
 <!-- QUOTE_END -->
 
 ---
