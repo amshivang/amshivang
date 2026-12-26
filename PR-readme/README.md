@@ -15,6 +15,7 @@ All 21 of my merged pull requests to upstream open-source projects, biggest proj
 | [**CTFd**](https://github.com/CTFd/CTFd) | [Add `.ruff_cache` to `.dockerignore` (#3163)](https://github.com/CTFd/CTFd/pull/3163) | ✅ Merged |
 | [**Open Suite**](https://github.com/scottsturrock/open-suite) | [Enforce ObjectInputFilter allowlist on project file deserialization (#40)](https://github.com/scottsturrock/open-suite/pull/40) | ✅ Merged |
 | [**CrossGL**](https://github.com/CrossGL/crosstl) | [Lower integer geometric builtins through float in CUDA and HIP (#5119)](https://github.com/CrossGL/crosstl/pull/5119) | ✅ Merged |
+| [**stem-splitter**](https://github.com/hmcelik/stem-splitter) | [Replace a mismatched audio extension on save instead of appending (#24)](https://github.com/hmcelik/stem-splitter/pull/24) | ✅ Merged |
 | [**slop-check**](https://github.com/tisankanj/slop-check) | [Read space-separated rule ids after slop-check-ignore (#218)](https://github.com/tisankanj/slop-check/pull/218) | ✅ Merged |
 | [**pumpfun-discord-alerts**](https://github.com/blixtrade/pumpfun-discord-alerts) | [Reject invalid `--min-dev-buy` and `--interval` values (#7)](https://github.com/blixtrade/pumpfun-discord-alerts/pull/7) | ✅ Merged |
 | [**pixel-cloud**](https://github.com/FurmanovVitaliy/pixel-cloud) | [Do not retry 404 responses (#11)](https://github.com/FurmanovVitaliy/pixel-cloud/pull/11) | ✅ Merged |
@@ -24,8 +25,6 @@ All 21 of my merged pull requests to upstream open-source projects, biggest proj
 | [**agenteval**](https://github.com/lokesh75-kank/agenteval) | [Count each relevant document once in recallAtK (#51)](https://github.com/lokesh75-kank/agenteval/pull/51) | ✅ Merged |
 | [**camelguard**](https://github.com/aniketatgithub/camelguard) | [Name the step for an empty ask prompt (#48)](https://github.com/aniketatgithub/camelguard/pull/48) | ✅ Merged |
 | [**superbstring**](https://github.com/sharjeelfaiq/superbstring) | [Keep blank lines in removeDuplicateLines (#48)](https://github.com/sharjeelfaiq/superbstring/pull/48) | ✅ Merged |
-
-| [**stem-splitter**](https://github.com/hmcelik/stem-splitter) | [Replace a mismatched audio extension on save instead of appending (#24)](https://github.com/hmcelik/stem-splitter/pull/24) | ✅ Merged |
 
 ## What each pull request did
 
@@ -73,6 +72,10 @@ Project files were loaded without checking what classes were inside them. A bad 
 
 In CUDA and HIP, functions like length and distance only accept float values. If you passed integers, the generated code would not compile. I made the translator convert integer inputs to float first. Integer code compiles fine now.
 
+### stem-splitter #24
+
+Saving a stem as FLAC when the name still ended in .wav gave a file with two extensions, and the saved message showed the wrong name. A known audio extension is now replaced when it does not match the chosen format. Dots in a title like Song Pt.2 stay where they are, and the message shows the real file name.
+
 ### slop-check #218
 
 You can tell slop-check to ignore certain rules on a line by naming them in a comment. With space-separated names, only the first one was being read and the rest still got reported. Now it keeps reading names as long as each word is a real rule id, and stops at the first word that is not. Ordinary comment text after the ids still works.
@@ -108,7 +111,3 @@ If a step had an empty ask prompt, the error did not say which step it came from
 ### superbstring #48
 
 removeDuplicateLines treated blank lines as duplicates, so the second blank line in a text was dropped and the paragraphs ran together. Blank lines are kept as they are now. When a repeated line is removed, the extra blank line it would have left behind goes too.
-
-### stem-splitter #24
-
-Saving a stem as FLAC when the name still ended in .wav gave a file with two extensions, and the saved message showed the wrong name. A known audio extension is now replaced when it does not match the chosen format. Dots in a title like Song Pt.2 stay where they are, and the message shows the real file name.
