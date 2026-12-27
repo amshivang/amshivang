@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"One Of The Greatest Discoveries A Man Makes, One Of His Great Surprises, Is To Find He Can Do What He Was Afraid He Couldn&#x27;T Do."</em> — <strong>Henry Ford</strong></p>
+<p align="center"><em>"Never Mistake Motion For Action."</em> — <strong>Ernest Hemingway</strong></p>
 <!-- QUOTE_END -->
 
 ---
