@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"I don&#x27;t count my sit-ups. I only start counting when it starts hurting. When I feel pain, that&#x27;s when I start counting, because that&#x27;s when it really counts."</em> — <strong>Muhammad Ali</strong></p>
+<p align="center"><em>"One Of The Greatest Discoveries A Man Makes, One Of His Great Surprises, Is To Find He Can Do What He Was Afraid He Couldn&#x27;T Do."</em> — <strong>Henry Ford</strong></p>
 <!-- QUOTE_END -->
 
 ---
