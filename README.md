@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Never make a decision in anger and never make a promise in happiness."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
+<p align="center"><em>"A Man Should Never Neglect His Family For Business."</em> — <strong>Walt Disney</strong></p>
 <!-- QUOTE_END -->
 
 ---
