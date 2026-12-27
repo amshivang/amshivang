@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"A Man Should Never Neglect His Family For Business."</em> — <strong>Walt Disney</strong></p>
+<p align="center"><em>"I don&#x27;t count my sit-ups. I only start counting when it starts hurting. When I feel pain, that&#x27;s when I start counting, because that&#x27;s when it really counts."</em> — <strong>Muhammad Ali</strong></p>
 <!-- QUOTE_END -->
 
 ---
