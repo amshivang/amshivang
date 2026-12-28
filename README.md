@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Never Mistake Motion For Action."</em> — <strong>Ernest Hemingway</strong></p>
+<p align="center"><em>"He That Composes Himself Is Wiser Than He That Composes A Book."</em> — <strong>Benjamin Franklin</strong></p>
 <!-- QUOTE_END -->
 
 ---
