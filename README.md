@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"He That Composes Himself Is Wiser Than He That Composes A Book."</em> — <strong>Benjamin Franklin</strong></p>
+<p align="center"><em>"He Who Is Fixed To A Star Does Not Change His Mind."</em> — <strong>Leonardo Da Vinci</strong></p>
 <!-- QUOTE_END -->
 
 ---
