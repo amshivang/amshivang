@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"He Who Is Fixed To A Star Does Not Change His Mind."</em> — <strong>Leonardo Da Vinci</strong></p>
+<p align="center"><em>"A thousand half-loves must be forsaken to take one whole heart home."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
