@@ -1,10 +1,11 @@
 # Merged pull requests
 
-All 23 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 26 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
 | [**ARTEX**](https://github.com/BaaRai/ARTEX) | [Run husky prepare from repo root so the pre-commit hook installs (#776)](https://github.com/BaaRai/ARTEX/pull/776) | ✅ Merged |
+| [**Metasploit Framework**](https://github.com/rapid7/metasploit-framework) | [Anchor option regexes to the whole string (#22303)](https://github.com/rapid7/metasploit-framework/pull/22303) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Skip the Windows-path navtree test on macOS and Linux (#1694)](https://github.com/gelenmedya/rustyfiles/pull/1694) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [The tray icon can be hidden while running in the background (#2558)](https://github.com/gelenmedya/rustyfiles/pull/2558) | ✅ Merged |
 | [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) | [Restart and shut down can skip the confirmation question (#3388)](https://github.com/gelenmedya/rustyfiles/pull/3388) | ✅ Merged |
@@ -17,6 +18,7 @@ All 23 of my merged pull requests to upstream open-source projects, biggest proj
 | [**CTFd**](https://github.com/CTFd/CTFd) | [Add `.ruff_cache` to `.dockerignore` (#3163)](https://github.com/CTFd/CTFd/pull/3163) | ✅ Merged |
 | [**Open Suite**](https://github.com/scottsturrock/open-suite) | [Enforce ObjectInputFilter allowlist on project file deserialization (#40)](https://github.com/scottsturrock/open-suite/pull/40) | ✅ Merged |
 | [**CrossGL**](https://github.com/CrossGL/crosstl) | [Lower integer geometric builtins through float in CUDA and HIP (#5119)](https://github.com/CrossGL/crosstl/pull/5119) | ✅ Merged |
+| [**ha_denonavr_plus**](https://github.com/johnnyh1975/ha_denonavr_plus) | [Do not build a second device identity from an all-zero MAC (#64, merged via #65)](https://github.com/johnnyh1975/ha_denonavr_plus/pull/65) | ✅ Merged |
 | [**stem-splitter**](https://github.com/hmcelik/stem-splitter) | [Replace a mismatched audio extension on save instead of appending (#24)](https://github.com/hmcelik/stem-splitter/pull/24) | ✅ Merged |
 | [**slop-check**](https://github.com/tisankanj/slop-check) | [Read space-separated rule ids after slop-check-ignore (#218)](https://github.com/tisankanj/slop-check/pull/218) | ✅ Merged |
 | [**pumpfun-discord-alerts**](https://github.com/blixtrade/pumpfun-discord-alerts) | [Reject invalid `--min-dev-buy` and `--interval` values (#7)](https://github.com/blixtrade/pumpfun-discord-alerts/pull/7) | ✅ Merged |
@@ -27,12 +29,17 @@ All 23 of my merged pull requests to upstream open-source projects, biggest proj
 | [**agenteval**](https://github.com/lokesh75-kank/agenteval) | [Count each relevant document once in recallAtK (#51)](https://github.com/lokesh75-kank/agenteval/pull/51) | ✅ Merged |
 | [**camelguard**](https://github.com/aniketatgithub/camelguard) | [Name the step for an empty ask prompt (#48)](https://github.com/aniketatgithub/camelguard/pull/48) | ✅ Merged |
 | [**superbstring**](https://github.com/sharjeelfaiq/superbstring) | [Keep blank lines in removeDuplicateLines (#48)](https://github.com/sharjeelfaiq/superbstring/pull/48) | ✅ Merged |
+| [**buymeatokens-discord-bot**](https://github.com/Renanuya/buymeatokens-discord-bot) | [fix: cap SHOWCASE_INTERVAL_MINUTES at 1440 (#19)](https://github.com/Renanuya/buymeatokens-discord-bot/pull/19) | ✅ Merged |
 
 ## What each pull request did
 
 ### ARTEX #776
 
 The pre-commit hook was not running at all. Husky was being set up from inside the web folder, so it could not find the git folder and just failed silently. I moved the setup to the repo root and pointed it at the web hooks. After that the hook installs properly and runs before commits.
+
+### Metasploit Framework #22303
+
+Option values were checked with a regex, but the check only needed part of the value to match. A value with a newline and extra text after it could slip through. I anchored the regex to the whole string, so the full value has to match. Bad values now get rejected instead of passing quietly.
 
 ### rustyfiles #1694
 
@@ -82,6 +89,10 @@ Project files were loaded without checking what classes were inside them. A bad 
 
 In CUDA and HIP, functions like length and distance only accept float values. If you passed integers, the generated code would not compile. I made the translator convert integer inputs to float first. Integer code compiles fine now.
 
+### ha_denonavr_plus #64
+
+A receiver can report an all-zero MAC address for hours. The integration treated that as a real address and created a second copy of the device and its entities. My fix in #64 made zeros count as no MAC at all. The maintainer took that commit into #65 with me as co-author, and it shipped in release 2.3.0b2.
+
 ### stem-splitter #24
 
 Saving a stem as FLAC when the name still ended in .wav gave a file with two extensions, and the saved message showed the wrong name. A known audio extension is now replaced when it does not match the chosen format. Dots in a title like Song Pt.2 stay where they are, and the message shows the real file name.
@@ -121,3 +132,7 @@ If a step had an empty ask prompt, the error did not say which step it came from
 ### superbstring #48
 
 removeDuplicateLines treated blank lines as duplicates, so the second blank line in a text was dropped and the paragraphs ran together. Blank lines are kept as they are now. When a repeated line is removed, the extra blank line it would have left behind goes too.
+
+### buymeatokens-discord-bot #19
+
+The showcase interval had a minimum of 5 minutes but no maximum. A very large value overflowed Node's timer and made the check run almost constantly. The config now accepts 5 to 1440 minutes and rejects anything outside that with an error naming both limits. The README, setup guide and example env file say the same.
