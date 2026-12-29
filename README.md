@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"A thousand half-loves must be forsaken to take one whole heart home."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"Out beyond ideas of wrongdoing and rightdoing there is a field. I&#x27;ll meet you there. When the soul lies down in that grass the world is too full to talk about."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
