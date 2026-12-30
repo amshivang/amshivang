@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Almost All Our Desires, When Examined, Contain Something Too Shameful To Reveal."</em> — <strong>Victor Hugo</strong></p>
+<p align="center"><em>"Boys, You Must Strive To Find Your Own Voice, Because The Longer You Wait To Begin The Less Likely You Are To Find It At All."</em> — <strong>Robin Williams</strong></p>
 <!-- QUOTE_END -->
 
 ---
