@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 26 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 27 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -21,6 +21,7 @@ All 26 of my merged pull requests to upstream open-source projects, biggest proj
 | [**ha_denonavr_plus**](https://github.com/johnnyh1975/ha_denonavr_plus) | [Do not build a second device identity from an all-zero MAC (#64, merged via #65)](https://github.com/johnnyh1975/ha_denonavr_plus/pull/65) | ✅ Merged |
 | [**stem-splitter**](https://github.com/hmcelik/stem-splitter) | [Replace a mismatched audio extension on save instead of appending (#24)](https://github.com/hmcelik/stem-splitter/pull/24) | ✅ Merged |
 | [**slop-check**](https://github.com/tisankanj/slop-check) | [Read space-separated rule ids after slop-check-ignore (#218)](https://github.com/tisankanj/slop-check/pull/218) | ✅ Merged |
+| [**slop-check**](https://github.com/tisankanj/slop-check) | [Allow custom rule ids in the config schema (#987)](https://github.com/tisankanj/slop-check/pull/987) | ✅ Merged |
 | [**pumpfun-discord-alerts**](https://github.com/blixtrade/pumpfun-discord-alerts) | [Reject invalid `--min-dev-buy` and `--interval` values (#7)](https://github.com/blixtrade/pumpfun-discord-alerts/pull/7) | ✅ Merged |
 | [**pixel-cloud**](https://github.com/FurmanovVitaliy/pixel-cloud) | [Do not retry 404 responses (#11)](https://github.com/FurmanovVitaliy/pixel-cloud/pull/11) | ✅ Merged |
 | [**ml-failure-lab**](https://github.com/sricharanreddycheruku/ml-failure-lab) | [Always include `label_distribution` in the check-split report (#122)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/122) | ✅ Merged |
@@ -100,6 +101,10 @@ Saving a stem as FLAC when the name still ended in .wav gave a file with two ext
 ### slop-check #218
 
 You can tell slop-check to ignore certain rules on a line by naming them in a comment. With space-separated names, only the first one was being read and the rest still got reported. Now it keeps reading names as long as each word is a real rule id, and stops at the first word that is not. Ordinary comment text after the ids still works.
+
+### slop-check #987
+
+The config schema only listed the built-in rule ids, so editors marked a config that used custom rules as an error even when slop-check itself accepted it. The schema now allows custom rule ids with on, off, or warn values, while invalid ids and values still fail.
 
 ### pumpfun-discord-alerts #7
 
