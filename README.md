@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Love Matches, So Called, Have Illusion For Their Father And Need For Their Mother."</em> — <strong>Friedrich Nietzsche</strong></p>
+<p align="center"><em>"Almost All Our Desires, When Examined, Contain Something Too Shameful To Reveal."</em> — <strong>Victor Hugo</strong></p>
 <!-- QUOTE_END -->
 
 ---
