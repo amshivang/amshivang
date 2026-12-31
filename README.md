@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Do not get elated at any victory, for all such victory is subject to the will of God."</em> — <strong>Abu Bakr (R.A)</strong></p>
+<p align="center"><em>"You Don&#x27;T Have To See The Whole Staircase, Just Take The First Step."</em> — <strong>Martin Luther King  Jr.</strong></p>
 <!-- QUOTE_END -->
 
 ---
