@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"You Don&#x27;T Have To See The Whole Staircase, Just Take The First Step."</em> — <strong>Martin Luther King  Jr.</strong></p>
+<p align="center"><em>"Don&#x27;t get lost in your pain, know that one day your pain will become your cure."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
