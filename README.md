@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Boys, You Must Strive To Find Your Own Voice, Because The Longer You Wait To Begin The Less Likely You Are To Find It At All."</em> — <strong>Robin Williams</strong></p>
+<p align="center"><em>"Do not get elated at any victory, for all such victory is subject to the will of God."</em> — <strong>Abu Bakr (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
