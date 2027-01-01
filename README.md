@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"There is one way of breathing that is shameful and constricted. Then, there&#x27;s another way: a breath of love that takes you all the way to infinity."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"There is no greater wealth than wisdom, no greater poverty than ignorance; no greater heritage than culture and no greater support than consultation."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
 <!-- QUOTE_END -->
 
 ---
