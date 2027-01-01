@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"You Have Enemies? Good. That Means You&#x27;Ve Stood Up For Something, Sometime In Your Life."</em> — <strong>Winston Churchill</strong></p>
+<p align="center"><em>"If You Don&#x27;T Like Something, Change It. If You Can&#x27;T Change It, Change Your Attitude."</em> — <strong>Maya Angelou</strong></p>
 <!-- QUOTE_END -->
 
 ---
