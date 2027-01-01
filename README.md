@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"If You Don&#x27;T Like Something, Change It. If You Can&#x27;T Change It, Change Your Attitude."</em> — <strong>Maya Angelou</strong></p>
+<p align="center"><em>"There is one way of breathing that is shameful and constricted. Then, there&#x27;s another way: a breath of love that takes you all the way to infinity."</em> — <strong>Rumi</strong></p>
 <!-- QUOTE_END -->
 
 ---
