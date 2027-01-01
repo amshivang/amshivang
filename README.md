@@ -83,7 +83,7 @@ Merged pull requests to upstream open-source projects:
 | [**CTFd**](https://github.com/CTFd/CTFd) | [#3163](https://github.com/CTFd/CTFd/pull/3163) Add `.ruff_cache` to `.dockerignore` |
 | [**Open Suite**](https://github.com/scottsturrock/open-suite) | [#40](https://github.com/scottsturrock/open-suite/pull/40) Enforce ObjectInputFilter allowlist on project file deserialization |
 
-[Total PRs merged: 27](PR-readme/)
+[Total PRs merged: 29](PR-readme/)
 
 ---
 

@@ -1,6 +1,6 @@
 # Merged pull requests
 
-All 27 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
+All 29 of my merged pull requests to upstream open-source projects, biggest project first. The top five are also on my [profile README](../README.md).
 
 | Project | Contribution | Status |
 | :--- | :--- | :---: |
@@ -26,6 +26,8 @@ All 27 of my merged pull requests to upstream open-source projects, biggest proj
 | [**pixel-cloud**](https://github.com/FurmanovVitaliy/pixel-cloud) | [Do not retry 404 responses (#11)](https://github.com/FurmanovVitaliy/pixel-cloud/pull/11) | ✅ Merged |
 | [**ml-failure-lab**](https://github.com/sricharanreddycheruku/ml-failure-lab) | [Always include `label_distribution` in the check-split report (#122)](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/122) | ✅ Merged |
 | [**codemind**](https://github.com/Tuhin-SnapD/codemind) | [Index every stacked route decorator (#49)](https://github.com/Tuhin-SnapD/codemind/pull/49) | ✅ Merged |
+| [**codemind**](https://github.com/Tuhin-SnapD/codemind) | [Report workflow collection failures instead of an empty list (#67)](https://github.com/Tuhin-SnapD/codemind/pull/67) | ✅ Merged |
+| [**switchboard**](https://github.com/abc000cool/switchboard) | [Refuse unknown options in task (#172)](https://github.com/abc000cool/switchboard/pull/172) | ✅ Merged |
 | [**session-bridge**](https://github.com/jordanrburger/session-bridge) | [Return empty string for non-positive truncate limits (#26)](https://github.com/jordanrburger/session-bridge/pull/26) | ✅ Merged |
 | [**agenteval**](https://github.com/lokesh75-kank/agenteval) | [Count each relevant document once in recallAtK (#51)](https://github.com/lokesh75-kank/agenteval/pull/51) | ✅ Merged |
 | [**camelguard**](https://github.com/aniketatgithub/camelguard) | [Name the step for an empty ask prompt (#48)](https://github.com/aniketatgithub/camelguard/pull/48) | ✅ Merged |
@@ -121,6 +123,14 @@ The check-split report dropped the label distribution key when no label column w
 ### codemind #49
 
 A handler can have more than one route decorator stacked on it, like a main path and an old alias. Only the first one was getting indexed, so the alias never showed up in the traces. I changed the search to collect every match instead of stopping at the first. Single-decorator handlers work the same as before.
+
+### codemind #67
+
+Workflow collection swallowed every git error and returned an empty list, so a bad commit hash or a folder that was not a git repo looked like a repo with no workflows. It now raises an error with the underlying cause, and the API responses carry a workflows_error message, or null when collection works. A valid repo with no workflow files still returns an empty list.
+
+### switchboard #172
+
+A mistyped option in switchboard task became part of the task title, so the task was created without the setting that was asked for and the command still said it worked. Unknown options are now refused before anything is created, with an error naming the option and listing the four that task takes. Titles that contain an option in quotes still work.
 
 ### session-bridge #26
 
