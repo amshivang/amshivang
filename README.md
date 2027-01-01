@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"Don&#x27;t get lost in your pain, know that one day your pain will become your cure."</em> — <strong>Rumi</strong></p>
+<p align="center"><em>"You Have Enemies? Good. That Means You&#x27;Ve Stood Up For Something, Sometime In Your Life."</em> — <strong>Winston Churchill</strong></p>
 <!-- QUOTE_END -->
 
 ---
