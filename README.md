@@ -99,7 +99,7 @@ Merged pull requests to upstream open-source projects:
 ---
 
 <!-- QUOTE_START -->
-<p align="center"><em>"There is no greater wealth than wisdom, no greater poverty than ignorance; no greater heritage than culture and no greater support than consultation."</em> — <strong>Ali ibn Abi Talib (R.A)</strong></p>
+<p align="center"><em>"As a child of God, I am greater than anything that can happen to me."</em> — <strong>Abdul Kalam</strong></p>
 <!-- QUOTE_END -->
 
 ---
